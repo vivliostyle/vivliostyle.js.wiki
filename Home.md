@@ -1,0 +1,3 @@
+# Vivliostyle-core
+
+[[Development]]
