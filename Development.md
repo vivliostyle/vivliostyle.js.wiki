@@ -1,0 +1,50 @@
+Vivliostyle.js consists of two components:
+- [vivliostyle-core](https://github.com/vivliostyle/vivliostyle.js): Core page layout engine. Written in raw ES5 (with type annotations in comments), type-checked and minified with [Closure Compiler](https://developers.google.com/closure/compiler/).
+- [vivliostyle-ui](https://github.com/vivliostyle/vivliostyle-ui): Viewer UI for Vivliostyle.js. Written in raw ES5 + ES6 modules. ES6 modules are concatenated with [Babel](https://babeljs.io/).
+
+## Setting up development environment
+
+Make sure that the followings are installed:
+
+- [Node.js](https://nodejs.org)
+- Java (To run Closure Compiler)
+- [Compass](http://compass-style.org/) (To build vivliostyle-ui)
+
+Clone [vivliostyle-core (repo is named as `vivliostyle.js`)](https://github.com/vivliostyle/vivliostyle.js) and [vivliostyle-ui](https://github.com/vivliostyle/vivliostyle-ui):
+```
+git clone git@github.com:vivliostyle/vivliostyle.js.git
+git clone git@github.com:vivliostyle/vivliostyle-ui.git
+```
+
+Vivliostyle-core is listed as a dependency in `package.json` of vivliostyle-ui. During development, you want to use the local copy of vivliostyle-core, rather than a package installed from npm. For this purpose, use `npm link` to make a symbolic link:
+```
+cd vivliostyle-ui
+npm link ../vivliostyle.js
+```
+
+Build and serve with Node.js:
+```
+npm install
+npm run serve-dev
+```
+With `npm run serve-dev`, vivliostyle-ui is built, a web server starts ([Browsersync](https://browsersync.io/) with live-reload enabled), and Google Chrome should automatically open. If no browser opens, open <http://localhost:3000/vivliostyle.js/test/files/>. On saving any source file, the browser automatically reloads.
+
+If you want to start a web server on your own, run `npm run build-dev` instead of `npm run serve-dev`, then start your favorite web server.
+
+## Viewer and test files
+
+Viewer HTML file (in development mode) is located at `vivliostyle-ui/build/vivliostyle-viewer-dev.html`. You can open an (X)HTML file with a URL (relative to the viewer HTML file) specified to `x` hash parameter. For example, <http://localhost:3000/vivliostyle-ui/build/vivliostyle-viewer-dev.html#x=../../vivliostyle.js/test/files/print_media/index.html> opens a test file for print media located at `vivliostyle.js/test/files/print_media/index.html`. You can also open an EPUB directory (unzipped EPUB file) by `b` parameter. For example, <http://localhost:3000/vivliostyle-ui/build/vivliostyle-viewer-dev.html#b=../../vivliostyle.js/samples/niimi/> opens a sample EPUB directory located at `vivliostyle.js/samples/niimi/`. Note that you cannot omit the trailing slash.
+
+Test HTML files, indented to be used during development, are located at `vivliostyle.js/test/files/`. You are encouraged to add test files useful for implementing and verifying features.
+
+`vivliostyle.js/samples/` directory holds a public sample files, which are deployed to [the sample page on vivliostyle.com](http://vivliostyle.com/en/sample/).
+
+## Testing
+
+JS files are type-checked and minified with Closure Compiler. To run the Closure Compiler, run `npm run build`. The sources are type-checked and the minified file is generated under `lib/` directory.
+
+[Jasmine](http://jasmine.github.io/) is used for unit testing. Spec files are located under `test/spec/`. To run unit tests on a local machine, run `npm test:local`.
+
+[A forked version of CSSWG reftests](https://github.com/vivliostyle/csswg-test) can be run with vivliostyle-core. See files under `test/wpt/` for details.
+
+The unit tests and reftests (listed in `test/wpt/metadata/MANIFEST.json`) are automatically run on push to GitHub on [Travis CI](https://travis-ci.org/vivliostyle/vivliostyle.js). When pushed to master, after all tests pass, the code will be automatically deployed to the sample page on vivliostyle.com](http://vivliostyle.com/en/sample/), so please be careful when pushing to master (merging PR).
