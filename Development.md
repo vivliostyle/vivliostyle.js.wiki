@@ -69,11 +69,27 @@ Source files under `src/` are briefly described below.
 <dt>adapt/task.js</dt>
 <dd>Task scheduling.</dd>
 <dt>adapt/expr.js</dt>
-<dd>Definitions for <a href="http://www.idpf.org/epub/pgt/#s2"><em>expressions</em> in Adaptive Layout</a>.</dd>
+<dd>Definitions for <a href="http://www.idpf.org/epub/pgt/#s2"><em>expressions</em> of Adaptive Layout</a>.</dd>
 <dt>adapt/css.js</dt>
 <dd>Definitions for various CSS values.</dd>
 <dt>adapt/cssparse.js</dt>
 <dd>CSS parser.</dd>
 <dt>adapt/csscasc.js</dt>
 <dd>Classes for selector matching and cascading calculation.</dd>
+<dt>adapt/vtree.js</dt>
+<dd>View tree data structures.</dd>
+<dt>adapt/cssstyler.js</dt>
+<dd>Apply CSS cascade to a document incrementally.</dd>
+<dt>adapt/font.js</dt>
+<dd>Web font handling.</dd>
+<dt>adapt/pm.js</dt>
+<dd>Classes for <a href="http://www.idpf.org/epub/pgt/#s3.4">page masters of Adaptive Layout</a>.</dd>
+<dt>vivliostyle/pagefloat.js</dt>
+<dd>Page floats.</dd>
+<dt>adapt/vgen.js</dt>
+<dd>Generation of view tree.</dd>
+<dt>adapt/layout.js</dt>
+<dd>Content layout inside regions, including column breaking etc.</dd>
+<dt>vivliostyle/page.js</dt>
+<dd>Support for <a href="https://drafts.csswg.org/css-page/">CSS Paged Media</a>.</dd>
 </dl>
