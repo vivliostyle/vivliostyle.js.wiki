@@ -56,3 +56,18 @@ You can build a production version of Vivliostyle.js by running `npm run build` 
 ## Development mode
 
 In development mode (`npm run build-dev`/`serve-dev`), source JS files of vivliostyle-core (located under vivliostyle.js/src) are directly loaded by the browser. The loading order is written in `src/source-list.js`. When you add a new JS file, do not forget to add it to the list in a correct position.
+
+## Code
+
+Source files under `src/` are briefly described below.
+
+<dl>
+<dt>vivliostyle/viewer.js</dt>
+<dd>Exposed interface of vivliostyle-core. To use vivliostyle-core, instantiate `vivliostyle.viewer.Viewer`, set options, register event listeners by `addListener` method, and call `loadDocument` or `loadEPUB` method.</dd>
+<dt>vivliostyle/constants.js</dt>
+<dd>Defines constants used throughout the library.</dd>
+<dt>adapt/task.js</dt>
+<dd>Task scheduling.</dd>
+<dt>adapt/expr.js</dt>
+<dd>Definitions for <a href="http://www.idpf.org/epub/pgt/#s2"><em>expressions</em> in Adaptive Layout</a>.</dd>
+</dl>
