@@ -47,7 +47,7 @@ JS files are type-checked and minified with Closure Compiler. To run the Closure
 
 [A forked version of CSSWG reftests](https://github.com/vivliostyle/csswg-test) can be run with vivliostyle-core. See files under `test/wpt/` for details.
 
-The unit tests and reftests (listed in `test/wpt/metadata/MANIFEST.json`) are automatically run on push to GitHub on [Travis CI](https://travis-ci.org/vivliostyle/vivliostyle.js). When pushed to master, after all tests pass, the code will be automatically deployed to the sample page on vivliostyle.com](http://vivliostyle.com/en/sample/), so please be careful when pushing to master (merging PR).
+The unit tests and reftests (listed in `test/wpt/metadata/MANIFEST.json`) are automatically run on push to GitHub on [Travis CI](https://travis-ci.org/vivliostyle/vivliostyle.js). When pushed to master, after all tests pass, the code will be automatically deployed to [the sample page on vivliostyle.com](http://vivliostyle.com/en/sample/), so please be careful when pushing to master (merging PR).
 
 ## Building production version
 
