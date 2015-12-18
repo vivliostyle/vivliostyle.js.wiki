@@ -70,4 +70,10 @@ Source files under `src/` are briefly described below.
 <dd>Task scheduling.</dd>
 <dt>adapt/expr.js</dt>
 <dd>Definitions for <a href="http://www.idpf.org/epub/pgt/#s2"><em>expressions</em> in Adaptive Layout</a>.</dd>
+<dt>adapt/css.js</dt>
+<dd>Definitions for various CSS values.</dd>
+<dt>adapt/cssparse.js</dt>
+<dd>CSS parser.</dd>
+<dt>adapt/csscasc.js</dt>
+<dd>Classes for selector matching and cascading calculation.</dd>
 </dl>
