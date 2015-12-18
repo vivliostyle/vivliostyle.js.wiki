@@ -92,4 +92,8 @@ Source files under `src/` are briefly described below.
 <dd>Content layout inside regions, including column breaking etc.</dd>
 <dt>vivliostyle/page.js</dt>
 <dd>Support for <a href="https://drafts.csswg.org/css-page/">CSS Paged Media</a>.</dd>
+<dt>adapt/ops.js</dt>
+<dd>Select page master, layout regions (columns) one by one etc.</dd>
+<dt>adapt/epub.js</dt>
+<dd>Handling EPUB metadata, rendering pages etc.</dd>
 </dl>
