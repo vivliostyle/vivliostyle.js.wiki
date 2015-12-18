@@ -41,10 +41,18 @@ Test HTML files, indented to be used during development, are located at `vivlios
 
 ## Testing
 
-JS files are type-checked and minified with Closure Compiler. To run the Closure Compiler, run `npm run build`. The sources are type-checked and the minified file is generated under `lib/` directory.
+JS files are type-checked and minified with Closure Compiler. To run the Closure Compiler, run `npm run build` (under vivliostyle.js directory). The sources are type-checked and the minified file is generated under `lib/` directory.
 
 [Jasmine](http://jasmine.github.io/) is used for unit testing. Spec files are located under `test/spec/`. To run unit tests on a local machine, run `npm test:local`.
 
 [A forked version of CSSWG reftests](https://github.com/vivliostyle/csswg-test) can be run with vivliostyle-core. See files under `test/wpt/` for details.
 
 The unit tests and reftests (listed in `test/wpt/metadata/MANIFEST.json`) are automatically run on push to GitHub on [Travis CI](https://travis-ci.org/vivliostyle/vivliostyle.js). When pushed to master, after all tests pass, the code will be automatically deployed to the sample page on vivliostyle.com](http://vivliostyle.com/en/sample/), so please be careful when pushing to master (merging PR).
+
+## Building production version
+
+You can build a production version of Vivliostyle.js by running `npm run build` under vivliostyle-ui directory. All JS files of vivliostyle-ui and vivliostyle.js are concatenated to a single file.
+
+## Development mode
+
+In development mode (`npm run build-dev`/`serve-dev`), source JS files of vivliostyle-core (located under vivliostyle.js/src) are directly loaded by the browser. The loading order is written in `src/source-list.js`. When you add a new JS file, do not forget to add it to the list in a correct position.
