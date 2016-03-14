@@ -57,6 +57,22 @@ You can build a production version of Vivliostyle.js by running `npm run build` 
 
 In development mode (`npm run build-dev`/`serve-dev`), source JS files of vivliostyle-core (located under vivliostyle.js/src) are directly loaded by the browser. The loading order is written in `src/source-list.js`. When you add a new JS file, do not forget to add it to the list in a correct position.
 
+## Maintaining documents
+
+Please update following documents as developing.
+
+- [`CHANGELOG.md`](https://github.com/vivliostyle/vivliostyle.js/blob/master/CHANGELOG.md)
+- [`doc/property-doc-generated.md`](https://github.com/vivliostyle/vivliostyle.js/blob/master/doc/property-doc-generated.md)
+ - This file can be generated with [`build/generate-property-doc.js`](https://github.com/vivliostyle/vivliostyle.js/blob/master/build/generate-property-doc.js) script as follows:
+  ```sh
+  cd doc
+  curl -o anchors.json 'http://api.csswg.org/shepherd/spec/?anchors&draft'  # Download spec data
+  cd ../build
+  node generate-property-doc
+  ```
+- [`doc/supported-features.md`](https://github.com/vivliostyle/vivliostyle.js/blob/master/doc/supported-features.md)
+ - Document about features (values, selectors, at-rules, media queries and properties) supported by Vivliostyle. Automatically deployed to https://vivliostyle.github.io/vivliostyle.js/docs/supported-features.html. Update this file using information in `property-doc-generated.md`.
+
 ## Code
 
 Source files under `src/` are briefly described below.
