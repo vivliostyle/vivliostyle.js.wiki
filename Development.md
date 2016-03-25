@@ -41,6 +41,8 @@ Test HTML files, indented to be used during development, are located at `vivlios
 
 ## Testing
 
+You need to run `npm install` under vivliostyle.js directory before running the followings.
+
 JS files are type-checked and minified with Closure Compiler. To run the Closure Compiler, run `npm run build` (under vivliostyle.js directory). The sources are type-checked and the minified file is generated under `lib/` directory.
 
 [Jasmine](http://jasmine.github.io/) is used for unit testing. Spec files are located under `test/spec/`. To run unit tests on a local machine, run `npm run test:local`.
