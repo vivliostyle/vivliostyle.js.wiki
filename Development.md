@@ -68,9 +68,8 @@ Please update following documents as developing.
  - This file can be generated with [`build/generate-property-doc.js`](https://github.com/vivliostyle/vivliostyle.js/blob/master/build/generate-property-doc.js) script as follows:
   ```sh
   cd doc
-  curl -o anchors.json 'http://api.csswg.org/shepherd/spec/?anchors&draft'  # Download spec data
-  cd ../build
-  node generate-property-doc
+  curl -o anchors.json -H "Accept: application/json" 'https://test.csswg.org/shepherd/api/spec/?anchors&draft'  # Download spec data
+  node ../build/generate-property-doc
   ```
 - [`doc/supported-features.md`](https://github.com/vivliostyle/vivliostyle.js/blob/master/doc/supported-features.md)
  - Document about features (values, selectors, at-rules, media queries and properties) supported by Vivliostyle. Automatically deployed to https://vivliostyle.github.io/vivliostyle.js/docs/supported-features.html. Update this file using information in `property-doc-generated.md`.
