@@ -19,12 +19,12 @@ git clone git@github.com:vivliostyle/vivliostyle-ui.git
 Vivliostyle-core is listed as a dependency in `package.json` of vivliostyle-ui. During development, you want to use the local copy of vivliostyle-core, rather than a package installed from npm. For this purpose, use `npm link` to make a symbolic link:
 ```
 cd vivliostyle-ui
+npm install
 npm link ../vivliostyle.js
 ```
 
 Build and serve with Node.js:
 ```
-npm install
 npm run serve-dev
 ```
 With `npm run serve-dev`, vivliostyle-ui is built, a web server starts ([Browsersync](https://browsersync.io/) with live-reload enabled), and Google Chrome should automatically open. If no browser opens, open <http://localhost:3000/vivliostyle.js/test/files/>. On saving any source file, the browser automatically reloads.
