@@ -1,5 +1,5 @@
-Vivliostyle.js consists of two components:
-- [vivliostyle-core](https://github.com/vivliostyle/vivliostyle.js): Core page layout engine. Written in raw ES5 (with type annotations in comments), type-checked and minified with [Closure Compiler](https://developers.google.com/closure/compiler/).
+Vivliostyle Viewer consists of two components:
+- [vivliostyle.js](https://github.com/vivliostyle/vivliostyle.js): Core page layout engine. Written in raw ES5 (with type annotations in comments), type-checked and minified with [Closure Compiler](https://developers.google.com/closure/compiler/).
 - [vivliostyle-ui](https://github.com/vivliostyle/vivliostyle-ui): Viewer UI for Vivliostyle.js. Written in raw ES5 + ES6 modules. ES6 modules are concatenated with [Babel](https://babeljs.io/).
 
 ## Setting up development environment
@@ -10,13 +10,13 @@ Make sure that the followings are installed:
 - Java (To run Closure Compiler)
 - [Compass](http://compass-style.org/) (To build vivliostyle-ui)
 
-Clone [vivliostyle-core (repo is named as `vivliostyle.js`)](https://github.com/vivliostyle/vivliostyle.js) and [vivliostyle-ui](https://github.com/vivliostyle/vivliostyle-ui):
+Clone [vivliostyle.js](https://github.com/vivliostyle/vivliostyle.js) and [vivliostyle-ui](https://github.com/vivliostyle/vivliostyle-ui):
 ```
 git clone git@github.com:vivliostyle/vivliostyle.js.git
 git clone git@github.com:vivliostyle/vivliostyle-ui.git
 ```
 
-Vivliostyle-core is listed as a dependency in `package.json` of vivliostyle-ui. During development, you want to use the local copy of vivliostyle-core, rather than a package installed from npm. For this purpose, use `npm link` to make a symbolic link:
+Vivliostyle.js is listed as a dependency in `package.json` of vivliostyle-ui. During development, you want to use the local copy of vivliostyle.js, rather than a package installed from npm. For this purpose, use `npm link` to make a symbolic link:
 ```
 cd vivliostyle-ui
 npm install
@@ -47,9 +47,9 @@ JS files are type-checked and minified with Closure Compiler. To run the Closure
 
 [Jasmine](http://jasmine.github.io/) is used for unit testing. Spec files are located under `test/spec/`. To run unit tests on a local machine, run `npm run test:local`.
 
-[A forked version of CSSWG reftests](https://github.com/vivliostyle/csswg-test) can be run with vivliostyle-core. See files under `test/wpt/` for details.
+[A forked version of CSSWG reftests](https://github.com/vivliostyle/csswg-test) can be run with vivliostyle.js. See files under `test/wpt/` for details.
 
-The unit tests and reftests (listed in `test/wpt/metadata/MANIFEST.json`) are automatically run on push to GitHub on [Travis CI](https://travis-ci.org/vivliostyle/vivliostyle.js). When pushed to master, after all tests pass, the code will be automatically deployed to [the sample page on vivliostyle.com](http://vivliostyle.com/en/sample/), so please be careful when pushing to master (merging PR).
+The unit tests and reftests (listed in `test/wpt/metadata/MANIFEST.json`) are automatically run on push to GitHub on [Travis CI](https://travis-ci.org/vivliostyle/vivliostyle.js). When pushed to master, after all tests pass, the code will be automatically deployed to [the sample page on vivliostyle.org](https://vivliostyle.org/samples/), so please be careful when pushing to master (merging PR).
 
 ## Building production version
 
@@ -57,7 +57,7 @@ You can build a production version of Vivliostyle.js by running `npm run build` 
 
 ## Development mode
 
-In development mode (`npm run build-dev`/`serve-dev`), source JS files of vivliostyle-core (located under vivliostyle.js/src) are directly loaded by the browser. The loading order is written in `src/source-list.js`. When you add a new JS file, do not forget to add it to the list in a correct position.
+In development mode (`npm run build-dev`/`serve-dev`), source JS files of vivliostyle.js (located under vivliostyle.js/src) are directly loaded by the browser. The loading order is written in `src/source-list.js`. When you add a new JS file, do not forget to add it to the list in a correct position.
 
 ## Maintaining documents
 
@@ -80,7 +80,7 @@ Source files under `src/` are briefly described below.
 
 <dl>
 <dt>vivliostyle/viewer.js</dt>
-<dd>Exposed interface of vivliostyle-core. To use vivliostyle-core, instantiate `vivliostyle.viewer.Viewer`, set options, register event listeners by `addListener` method, and call `loadDocument` or `loadEPUB` method.</dd>
+<dd>Exposed interface of vivliostyle.js. To use vivliostyle.js, instantiate `vivliostyle.viewer.Viewer`, set options, register event listeners by `addListener` method, and call `loadDocument` or `loadEPUB` method.</dd>
 <dt>vivliostyle/constants.js</dt>
 <dd>Defines constants used throughout the library.</dd>
 <dt>adapt/task.js</dt>
