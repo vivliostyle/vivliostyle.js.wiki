@@ -1,3 +1,9 @@
+**Notes on JS to TypeScript migration (2019-07-15):** Vivliostyle.js is going to change its type check system from Google Closure Compiler to TypeScript. See the [JS-to-TS migration milestone](https://github.com/vivliostyle/vivliostyle.js/milestone/1), the working [TS-converted source](https://github.com/vivliostyle/vivliostyle.js/tree/TS/src/ts), and [Steps to test TS-converted vivliostyle.js](https://github.com/vivliostyle/vivliostyle.js/issues/520#issuecomment-511265378)
+
+↓This document needs to be updated when the JS to TS migration is complete.
+
+***
+
 Vivliostyle Viewer consists of two components:
 - [vivliostyle.js](https://github.com/vivliostyle/vivliostyle.js): Core page layout engine. Written in raw ES5 (with type annotations in comments), type-checked and minified with [Closure Compiler](https://developers.google.com/closure/compiler/).
 - [vivliostyle-ui](https://github.com/vivliostyle/vivliostyle-ui): Viewer UI for Vivliostyle.js. Written in raw ES5 + ES6 modules. ES6 modules are concatenated with [Babel](https://babeljs.io/).
