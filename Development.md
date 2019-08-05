@@ -116,7 +116,7 @@ Source files under `src/ts` are briefly described below.
 <dd>Page floats.</dd>
 <dt>adapt/vgen.ts</dt>
 <dd>Generation of view tree.</dd>
-<dt>adapt/layoutimpl.ts</dt>
+<dt>adapt/layout.ts</dt>
 <dd>Content layout inside regions, including column breaking etc.</dd>
 <dt>vivliostyle/pages.ts</dt>
 <dd>Support for <a href="https://drafts.csswg.org/css-page/">CSS Paged Media</a>.</dd>
