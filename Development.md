@@ -112,7 +112,7 @@ Source files under `src/ts` are briefly described below.
 <dd>Web font handling.</dd>
 <dt>adapt/pm.ts</dt>
 <dd>Classes for <a href="http://www.idpf.org/epub/pgt/#s3.4">page masters of Adaptive Layout</a>.</dd>
-<dt>vivliostyle/pagefloat.ts</dt>
+<dt>vivliostyle/pagefloats.ts</dt>
 <dd>Page floats.</dd>
 <dt>adapt/vgen.ts</dt>
 <dd>Generation of view tree.</dd>
