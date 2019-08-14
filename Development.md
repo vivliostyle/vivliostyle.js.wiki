@@ -4,7 +4,7 @@
 
 Vivliostyle Viewer consists of two components:
 - [vivliostyle.js](https://github.com/vivliostyle/vivliostyle.js): Core page layout engine. Written in **TypeScript** now.
-- [vivliostyle-ui](https://github.com/vivliostyle/vivliostyle-ui): Viewer UI for Vivliostyle.js. Written in raw ES5 + ES6 modules. ES6 modules are concatenated with [Babel](https://babeljs.io/).
+- [vivliostyle-ui](https://github.com/vivliostyle/vivliostyle-ui): Viewer UI for Vivliostyle.js. Written in JavaScript (ES6 modules).
 
 ## Setting up development environment
 
@@ -12,6 +12,8 @@ Make sure that the followings are installed:
 
 - [Node.js](https://nodejs.org)
 - [Compass](http://compass-style.org/) (To build vivliostyle-ui)
+
+**Note:** Recommend Node.js 10 or 11 for now. The vivliostyle-ui's build script uses Gulp 3 and not yet updated to Gulp 4 and [Gulp 3 is broken on Node 12](https://github.com/gulpjs/gulp/issues/2324).
 
 Clone [vivliostyle.js](https://github.com/vivliostyle/vivliostyle.js) and [vivliostyle-ui](https://github.com/vivliostyle/vivliostyle-ui):
 
@@ -46,7 +48,7 @@ If you want to start a web server on your own, run `npm run build-dev` instead o
 Viewer HTML file (in development mode) is located at `vivliostyle-ui/build/vivliostyle-viewer-dev.html`. You can open an (X)HTML file with a URL (relative to the viewer HTML file) specified to `x` hash parameter. For example, <http://localhost:3000/vivliostyle-ui/build/vivliostyle-viewer-dev.html#x=../../vivliostyle.js/test/files/print_media/index.html> opens a test file for print media located at `vivliostyle.js/test/files/print_media/index.html`. You can also open an EPUB directory (unzipped EPUB file) by `b` parameter. For example, <http://localhost:3000/vivliostyle-ui/build/vivliostyle-viewer-dev.html#b=../../vivliostyle.js/samples/niimi/> opens a sample EPUB directory located at `vivliostyle.js/samples/niimi/`. Note that you cannot omit the trailing slash.
 The `b` parameter also accepts Web publications (multi-HTML documents). See the PR: [Support Web Publications and similar multi-HTML documents with TOC navigation](https://github.com/vivliostyle/vivliostyle.js/pull/511).
 
-Test HTML files, intented to be used during development, are located at `vivliostyle.js/test/files/`. You are encouraged to add test files useful for implementing and verifying features.
+Test HTML files, intended to be used during development, are located at `vivliostyle.js/test/files/`. You are encouraged to add test files useful for implementing and verifying features.
 
 `vivliostyle.js/samples/` directory holds a public sample files, which are deployed to [the sample page on vivliostyle.org](https://vivliostyle.org/samples/).
 
@@ -56,7 +58,7 @@ You need to run `npm install` under vivliostyle.js directory before running the 
 
 The TypeScript source files are compiled and minified by webpack with ts-loader. To build the minified JS file, run `npm run build` (under vivliostyle.js directory). The sources are type-checked and the minified file is generated under `lib/` directory.
 
-[Jasmine](http://jasmine.github.io/) is used for unit testing. Spec files are located under `test/spec/`. To run unit tests on a local machine, run `npm run test:local`.
+[Jasmine](http://jasmine.github.io/) is used for unit testing. Spec files are located under `test/spec/`. To run unit tests on a local machine, run `npm run test-local`.
 
 ~~[A forked version of CSSWG reftests](https://github.com/vivliostyle/csswg-test) can be run with vivliostyle.js. See files under `test/wpt/` for details.~~ (Currently not working, need fix!)
 
@@ -68,7 +70,12 @@ You can build a production version of Vivliostyle.js by running `npm run build` 
 
 ## Development mode
 
-In development mode (`npm run build-dev`/`serve-dev`), the compiled JS file `vivliostyle.dev.js` and source map file `vivliostyle.dev.js` (both located under `vivliostyle.js/src`) are loaded by the browser and you can debug TypeScript  code in the browser's developer tools.
+In development mode (`npm run build-dev`/`serve-dev`), the compiled JS file `vivliostyle.dev.js` and source map file `vivliostyle.dev.js.map` (both located under `vivliostyle.js/src`) are loaded by the browser and you can debug TypeScript  code in the browser's developer tools.
+
+## To debug vivliostyle.js with other web app
+
+When debug vivliostyle.js with a web app that uses `vivliostyle.min.js`, it will be useful if source-level debugging is possible without changing the file name `vivliostyle.min.js` to `vivliostyle.dev.js`. For this purpose use `npm run build-debug`. This build mode is almost same as `build-dev` but the output filename is same as production build, `vivliostyle.min.js`, and the source map file `vivliostyle.min.js.map` is generated.
+
 
 ## Maintaining documents
 
@@ -86,6 +93,16 @@ Please update following documents as developing.
   - Document about features (values, selectors, at-rules, media queries and properties) supported by Vivliostyle. Automatically deployed to https://vivliostyle.github.io/vivliostyle.js/docs/supported-features.html. ~~Update this file using information in `property-doc-generated.md`.~~
 
 ## Code
+
+### Lint and code formatting
+
+Run `npm run lint` for lint and code format check (using [ESLint](https://eslint.org/) with [eslint-plugin-prettier](https://github.com/prettier/eslint-plugin-prettier)) for the vivliostyle.js source code.
+
+Run `npm run lint-fix` to fix fixable errors.
+
+We use the [default options of Prettier](https://prettier.io/docs/en/options.html) for code formatting. Use `npm run lint-fix` to keep the code pretty.
+
+### Source files
 
 Source files under `src/ts` are briefly described below.
 
@@ -125,6 +142,7 @@ Source files under `src/ts` are briefly described below.
 <dt>adapt/epub.ts</dt>
 <dd>Handling EPUB metadata, rendering pages etc.</dd>
 </dl>
+(There are more files... See the `src/ts` directory)
 
 ## Other dev documents
 
