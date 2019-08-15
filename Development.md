@@ -13,8 +13,6 @@ Make sure that the followings are installed:
 - [Node.js](https://nodejs.org)
 - [Compass](http://compass-style.org/) (To build vivliostyle-ui)
 
-**Note:** Recommend Node.js 10 or 11 for now. The vivliostyle-ui's build script uses Gulp 3 and not yet updated to Gulp 4 and [Gulp 3 is broken on Node 12](https://github.com/gulpjs/gulp/issues/2324).
-
 Clone [vivliostyle.js](https://github.com/vivliostyle/vivliostyle.js) and [vivliostyle-ui](https://github.com/vivliostyle/vivliostyle-ui):
 
 ```
