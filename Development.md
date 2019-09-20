@@ -8,7 +8,7 @@ Vivliostyle Viewer consists of two components:
 
 ## Setting up development environment
 
-Make sure that the followings are installed:
+Make sure that the following is installed:
 
 - [Node.js](https://nodejs.org)
 
