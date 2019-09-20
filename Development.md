@@ -1,4 +1,4 @@
-**Updated** 2019-08-05: [JS-to-TS migration](https://github.com/vivliostyle/vivliostyle.js/milestone/1)  finished. Vivliostyle.js changed its type check system from Google Closure Compiler to TypeScript.
+**Updated** 2019-08: [JS-to-TS migration](https://github.com/vivliostyle/vivliostyle.js/milestone/1)  finished. Vivliostyle.js changed its type check system from Google Closure Compiler to TypeScript.
 
 ***
 
@@ -11,7 +11,6 @@ Vivliostyle Viewer consists of two components:
 Make sure that the followings are installed:
 
 - [Node.js](https://nodejs.org)
-- [Compass](http://compass-style.org/) (To build vivliostyle-ui)
 
 Clone [vivliostyle.js](https://github.com/vivliostyle/vivliostyle.js) and [vivliostyle-ui](https://github.com/vivliostyle/vivliostyle-ui):
 
