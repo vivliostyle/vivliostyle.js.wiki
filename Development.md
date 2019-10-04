@@ -15,8 +15,8 @@ Make sure that the following is installed:
 Clone [vivliostyle.js](https://github.com/vivliostyle/vivliostyle.js) and [vivliostyle-ui](https://github.com/vivliostyle/vivliostyle-ui):
 
 ```
-git clone git@github.com:vivliostyle/vivliostyle.js.git
-git clone git@github.com:vivliostyle/vivliostyle-ui.git
+git clone https://github.com/vivliostyle/vivliostyle.js.git
+git clone https://github.com/vivliostyle/vivliostyle-ui.git
 ```
 
 Vivliostyle.js is listed as a dependency in `package.json` of vivliostyle-ui. During development, you want to use the local copy of vivliostyle.js, rather than a package installed from npm. For this purpose, use `npm link` to make a symbolic link:
@@ -26,6 +26,8 @@ cd vivliostyle-ui
 npm install
 npm link ../vivliostyle.js
 ```
+
+## Build and serve
 
 Build and serve with Node.js:
 
