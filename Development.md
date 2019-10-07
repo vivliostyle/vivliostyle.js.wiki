@@ -1,4 +1,6 @@
-**Updated** 2019-08: [JS-to-TS migration](https://github.com/vivliostyle/vivliostyle.js/milestone/1)  finished. Vivliostyle.js changed its type check system from Google Closure Compiler to TypeScript.
+**Update**
+- 2019-10-08: [Change directory structure](https://github.com/vivliostyle/vivliostyle.js/pull/552)
+- 2019-08-05: [JS-to-TS migration](https://github.com/vivliostyle/vivliostyle.js/pull/536) - Vivliostyle.js changed its type check system from Google Closure Compiler to TypeScript.
 
 ***
 
@@ -103,42 +105,42 @@ We use the [default options of Prettier](https://prettier.io/docs/en/options.htm
 
 ### Source files
 
-Source files under `src/ts` are briefly described below.
+Source files under `src/ts/vivliostyle` are briefly described below.
 
 <dl>
 <dt>vivliostyle/viewer.ts</dt>
 <dd>Exposed interface of vivliostyle.js. To use vivliostyle.js, instantiate vivliostyle.viewer.Viewer, set options, register event listeners by addListener method, and call loadDocument or loadPublication method.</dd>
 <dt>vivliostyle/constants.ts</dt>
 <dd>Defines constants used throughout the library.</dd>
-<dt>adapt/task.ts</dt>
+<dt>vivliostyle/task.ts</dt>
 <dd>Task scheduling.</dd>
-<dt>adapt/exprs.ts</dt>
+<dt>vivliostyle/exprs.ts</dt>
 <dd>Definitions for <a href="http://www.idpf.org/epub/pgt/#s2"><em>expressions</em> of Adaptive Layout</a>.</dd>
-<dt>adapt/css.ts</dt>
+<dt>vivliostyle/css.ts</dt>
 <dd>Definitions for various CSS values.</dd>
-<dt>adapt/cssparse.ts</dt>
+<dt>vivliostyle/cssparse.ts</dt>
 <dd>CSS parser.</dd>
-<dt>adapt/csscasc.ts</dt>
+<dt>vivliostyle/csscasc.ts</dt>
 <dd>Classes for selector matching and cascading calculation.</dd>
-<dt>adapt/vtree.ts</dt>
+<dt>vivliostyle/vtree.ts</dt>
 <dd>View tree data structures.</dd>
-<dt>adapt/cssstyler.ts</dt>
+<dt>vivliostyle/cssstyler.ts</dt>
 <dd>Apply CSS cascade to a document incrementally.</dd>
-<dt>adapt/font.ts</dt>
+<dt>vivliostyle/font.ts</dt>
 <dd>Web font handling.</dd>
-<dt>adapt/pm.ts</dt>
+<dt>vivliostyle/pm.ts</dt>
 <dd>Classes for <a href="http://www.idpf.org/epub/pgt/#s3.4">page masters of Adaptive Layout</a>.</dd>
 <dt>vivliostyle/pagefloats.ts</dt>
 <dd>Page floats.</dd>
-<dt>adapt/vgen.ts</dt>
+<dt>vivliostyle/vgen.ts</dt>
 <dd>Generation of view tree.</dd>
-<dt>adapt/layout.ts</dt>
+<dt>vivliostyle/layout.ts</dt>
 <dd>Content layout inside regions, including column breaking etc.</dd>
 <dt>vivliostyle/pages.ts</dt>
 <dd>Support for <a href="https://drafts.csswg.org/css-page/">CSS Paged Media</a>.</dd>
-<dt>adapt/ops.ts</dt>
+<dt>vivliostyle/ops.ts</dt>
 <dd>Select page master, layout regions (columns) one by one etc.</dd>
-<dt>adapt/epub.ts</dt>
+<dt>vivliostyle/epub.ts</dt>
 <dd>Handling EPUB metadata, rendering pages etc.</dd>
 </dl>
 (There are more files... See the `src/ts` directory)
