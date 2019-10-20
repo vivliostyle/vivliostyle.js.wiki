@@ -37,10 +37,11 @@ Build and serve with Node.js:
 cd ../vivliostyle.js
 npm run build-dev
 cd ../vivliostyle-ui
+npm run build-dev
 npm run serve-dev
 ```
 
-With `npm run serve-dev`, vivliostyle-ui is built, a web server starts ([Browsersync](https://browsersync.io/) with live-reload enabled), and Google Chrome should automatically open. If no browser opens, open <http://localhost:3000/vivliostyle.js/test/files/>. On saving any source file, the browser automatically reloads.
+With `npm run serve-dev`, a web server starts ([Browsersync](https://browsersync.io/) with live-reload enabled), and Google Chrome should automatically open. If no browser opens, open <http://localhost:3000/vivliostyle.js/test/files/>. On saving any source file, the browser automatically reloads.
 
 If you want to start a web server on your own, run `npm run build-dev` instead of `npm run serve-dev`, then start your favorite web server.
 
@@ -67,7 +68,7 @@ The unit tests ~~and reftests (listed in `test/wpt/metadata/MANIFEST.json`)~~ ar
 
 ## Building production version
 
-You can build a production version of Vivliostyle.js by running `npm run build` under vivliostyle-ui directory. All JS files of vivliostyle-ui and vivliostyle.js are concatenated to a single file.
+You can build a production version of Vivliostyle.js by running `npm run build` under both vivliostyle.js and  vivliostyle-ui directories. All JS files of vivliostyle-ui and vivliostyle.js are concatenated to a single file.
 
 ## Development mode
 
