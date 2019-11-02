@@ -116,7 +116,7 @@ Source files under `src/ts/vivliostyle` are briefly described below.
 <dt>vivliostyle/task.ts</dt>
 <dd>Task scheduling.</dd>
 <dt>vivliostyle/exprs.ts</dt>
-<dd>Definitions for <a href="http://www.idpf.org/epub/pgt/#s2"><em>expressions</em> of Adaptive Layout</a>.</dd>
+<dd>Definitions for <a href="http://web.archive.org/web/20190506055550im_/http://www.idpf.org/epub/pgt/#s2"><em>expressions</em> of Adaptive Layout</a>.</dd>
 <dt>vivliostyle/css.ts</dt>
 <dd>Definitions for various CSS values.</dd>
 <dt>vivliostyle/cssparse.ts</dt>
@@ -130,7 +130,7 @@ Source files under `src/ts/vivliostyle` are briefly described below.
 <dt>vivliostyle/font.ts</dt>
 <dd>Web font handling.</dd>
 <dt>vivliostyle/pm.ts</dt>
-<dd>Classes for <a href="http://www.idpf.org/epub/pgt/#s3.4">page masters of Adaptive Layout</a>.</dd>
+<dd>Classes for <a href="http://web.archive.org/web/20190506055550im_/http://www.idpf.org/epub/pgt/#s3.4">page masters of Adaptive Layout</a>.</dd>
 <dt>vivliostyle/pagefloats.ts</dt>
 <dd>Page floats.</dd>
 <dt>vivliostyle/vgen.ts</dt>
