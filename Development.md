@@ -35,6 +35,7 @@ Build and serve with Node.js:
 
 ```
 cd ../vivliostyle.js
+npm run build
 npm run build-dev
 cd ../vivliostyle-ui
 npm run build-dev
