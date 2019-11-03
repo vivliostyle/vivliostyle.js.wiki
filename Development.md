@@ -38,13 +38,12 @@ cd ../vivliostyle.js
 npm run build
 npm run build-dev
 cd ../vivliostyle-ui
+npm run build
 npm run build-dev
-npm run serve-dev
+npm run serve
 ```
 
-With `npm run serve-dev`, a web server starts ([Browsersync](https://browsersync.io/) with live-reload enabled), and Google Chrome should automatically open. If no browser opens, open <http://localhost:3000/vivliostyle.js/test/files/>. On saving any source file, the browser automatically reloads.
-
-If you want to start a web server on your own, run `npm run build-dev` instead of `npm run serve-dev`, then start your favorite web server.
+With `npm run serve`, a web server starts ([Browsersync](https://browsersync.io/) with live-reload enabled), and Google Chrome should automatically open. If no browser opens, open <http://localhost:3000/vivliostyle.js/test/files/>. On saving any source file, the browser automatically reloads.
 
 ## Viewer and test files
 
@@ -73,7 +72,7 @@ You can build a production version of Vivliostyle.js by running `npm run build` 
 
 ## Development mode
 
-In development mode (`npm run build-dev`/`serve-dev`), the compiled JS file `vivliostyle.dev.js` and source map file `vivliostyle.dev.js.map` (both located under `vivliostyle.js/src`) are loaded by the browser and you can debug TypeScript  code in the browser's developer tools.
+In development mode (`npm run build-dev`), the compiled JS file `vivliostyle.dev.js` and source map file `vivliostyle.dev.js.map` (both located under `vivliostyle.js/src`) are loaded by the browser and you can debug TypeScript  code in the browser's developer tools.
 
 ## To debug vivliostyle.js with other web app
 
