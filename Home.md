@@ -1,3 +1,4 @@
 # Vivliostyle-core
 
-[[Development]]
+- [[Development]]
+- [[Community]]
