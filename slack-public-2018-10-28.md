@@ -1,0 +1,10 @@
+# 2018-10-28
+
+|Time|Icon|Name|Message|
+|---|---|---|---|
+|19:53||Github [@frivoal:matrix.org]|[vivliostyle/vivliostyle-ui] MurakamiShinyu pushed 7 commits to master: <https://github.com/vivliostyle/vivliostyle-ui/commit/34bfbfbf06493859b21bb9e01b04a57e048b08d6MurakamiShinyu>: minor adjustmentMurakamiShinyu: Hide menu items zoom-to-actual-size and zoom-fit-to-screen when screen is narrowMurakamiShinyu: allow fullwidth digits on page number inputMurakamiShinyu: fix the bug that the location.href may be set to undefinedMurakamiShinyu: adjust page-left/right navigation UI colorMurakamiShinyu: prevent undesirable page swipeMurakamiShinyu: Use visual-viewport polyfill<br><https://github.com/WICG/visual-viewport>|
+|20:07||Github [@frivoal:matrix.org]|[vivliostyle/vivliostyle.js] MurakamiShinyu pushed to master: prevent page resizing on Android device when soft keyboard appears for input page number on viewer UI  - <https://github.com/vivliostyle/vivliostyle.js/commit/c529d7ad77d6467a9896e941e51861c83eca38fa>|
+|20:21||Github [@frivoal:matrix.org]|[vivliostyle/vivliostyle.js] MurakamiShinyu pushed to master: fix eslint error "Wrap the regexp literal in parens to disambiguate the slash"  - <https://github.com/vivliostyle/vivliostyle.js/commit/abaa137367f17525912f8e888d70edac4020a959>|
+|03:37||Github [@frivoal:matrix.org]|[vivliostyle/vivliostyle-ui] MurakamiShinyu pushed 2 commits to master: <https://github.com/vivliostyle/vivliostyle-ui/commit/b76f0ad402b2ff6aad3f46b803bf23d06cc01f02MurakamiShinyu>: fix "Cannot read property 'PageViewMode' of null" error occured on test/spec/viewmodels/settings-panel-spec.jsMurakamiShinyu: Update package.json|
+|03:38||Github [@frivoal:matrix.org]|[vivliostyle/vivliostyle.js] MurakamiShinyu pushed to master: Update package.json  - <https://github.com/vivliostyle/vivliostyle.js/commit/5e66a6065d2dfc3bbdeea12c4d2550e76071936b>|
+|03:46||Github [@frivoal:matrix.org]|[vivliostyle/vivliostyle.js] MurakamiShinyu pushed to gh-pages: Update vivliostyle.js (original commit: 5e66a6065d2dfc3bbdeea12c4d2550e76071936b)  - <https://github.com/vivliostyle/vivliostyle.js/commit/7e934126bad8f0f2905a24e646feb85ed928fd6d>|
