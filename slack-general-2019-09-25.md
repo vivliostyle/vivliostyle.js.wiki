@@ -1,0 +1,19 @@
+# 2019-09-25
+
+|Time|Icon|Name|Message|
+|---|---|---|---|
+|09:43|![](https://avatars.slack-edge.com/2018-04-27/354445776386_e258f5ed5ba887b08668_72.jpg)|shinyu|技術書典7に出展『Vivliostyleで本を作ろう Vol.2』公開！<br><https://vivliostyle.org/ja/blog/2019/09/25/make-books-with-vivliostyle-vol2/>|
+|09:43|![](https://avatars.slack-edge.com/2019-08-21/732685848020_f3f20736795184660348_72.png)|Kiara Translation|🇬🇧: Exhibited at Tech Book 7 “Let's make books with Vivliostyle Vol.2”!<br><https://vivliostyle.org/en/blog/2019/09/25/make-books-with-vivliostyle-vol2/>|
+|12:11|![](https://secure.gravatar.com/avatar/8138e6c5617d65e8056b6afc3a54da0c.jpg?s=72&d=https%3A%2F%2Fa.slack-edge.com%2Fdf10d%2Fimg%2Favatars%2Fava_0008-72.png)|徳江一義|:+1:|
+|12:11|![](https://avatars.slack-edge.com/2019-08-21/732685848020_f3f20736795184660348_72.png)|Kiara Translation|🇬🇧: :+1:<br>🇯🇵: ：+1：|
+|13:58|![](https://avatars.slack-edge.com/2018-04-27/354445776386_e258f5ed5ba887b08668_72.jpg)|shinyu|Vivliostyle開発メンバーの `@Johannes Wilm` が東京に来るので、10月5日（土曜日）の午後に、Vivliostyle開発者ミーティング（あるいはコードリーディング会）を行うことになりました。場所は東京都内のどこか会議室を借りたいと思います。私と `@spring-raining` が参加予定。ほかに参加できる方はいますか？|
+|13:58|![](https://avatars.slack-edge.com/2019-08-21/732685848020_f3f20736795184660348_72.png)|Kiara Translation|🇬🇧: Vivliostyle developer members come to Tokyo, so we decided to hold a Vivliostyle developer meeting (or code reading) on the afternoon of Saturday, October 5th. I would like to rent a meeting room somewhere in Tokyo. I and will be participating. Is there anyone else who can participate?|
+|14:00|![](https://avatars.slack-edge.com/2018-04-27/354445776386_e258f5ed5ba887b08668_72.jpg)|shinyu|(it seems Kiara translation’s bug that the names `@Johannes Wilm` and `@spring-raining` are lost: `s/developer members/dev member @Johannes Wilm/`; `s/I and/I and @spring-raining/`)|
+|14:14|![](https://avatars.slack-edge.com/2019-05-15/624511073651_25909952cd7a069ceed2_72.png)|akabeko|参加希望します|
+|14:14|![](https://avatars.slack-edge.com/2019-08-21/732685848020_f3f20736795184660348_72.png)|Kiara Translation|🇬🇧: I would like to participate|
+|14:29|![](https://avatars.slack-edge.com/2018-04-27/354445776386_e258f5ed5ba887b08668_72.jpg)|shinyu|Johannesは日本語を話せません。私やほかのメンバーは英語があまり話せません。そこで、このSlackでKiara Translationつきでチャットしながら、ミーティングをしようと思います。同時に議事録にもなります。<br>Vivliostyleの開発に関わりたい方はご参加ください。|
+|14:29|![](https://avatars.slack-edge.com/2019-08-21/732685848020_f3f20736795184660348_72.png)|Kiara Translation|🇬🇧: Johannes cannot speak Japanese. I and other members can't speak much English. So, I would like to have a meeting while chatting with Kiara Translation on this Slack. At the same time, it becomes a minutes.<br>Please join us if you are interested in Vivliostyle development.|
+|01:09|![](https://avatars.slack-edge.com/2018-04-27/354445776386_e258f5ed5ba887b08668_72.jpg)|shinyu|I created `#qa-team` channel. Purpose: Quality assurance, usability, samples, docs, web site (<http://vivliostyle.org|vivliostyle.org>), etc.<br>品質と使いやすさ、サンプル、ドキュメンテーション、ウェブサイト(<http://vivliostyle.org|vivliostyle.org>) などについてのチャンネル `#qa-team` を作りました。|
+|01:18|![](https://avatars.slack-edge.com/2018-04-27/354445776386_e258f5ed5ba887b08668_72.jpg)|shinyu|技術書典のあとで、小形さん、akabekoさん、田嶋さんと相談して、Vivliostyleをもっと多くの人に使ってもらえるように、ユーザーの視点で改善していくチーム(`#qa-team`)を作ろうということになりました。協力してくれる方どうぞよろしく！|
+|01:18|![](https://avatars.slack-edge.com/2019-08-21/732685848020_f3f20736795184660348_72.png)|Kiara Translation|🇬🇧: After the technical document, we consult with Mr. Ogata, Mr. akabeko, and Mr. Tajima, and improve the team from the user's perspective so that more people can use Vivliostyle (&lt;# CNR65K6KE | qa-team &gt;) Was made. Thank you for your cooperation!|
+|01:24|![](https://avatars.slack-edge.com/2018-04-27/354445776386_e258f5ed5ba887b08668_72.jpg)|shinyu|`s/After the technical document/After the TechBookFest/; s/and improve the team/and decided to make a team for improvement/`|
