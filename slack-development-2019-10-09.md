@@ -1,0 +1,6 @@
+# 2019-10-09
+
+|Time|Icon|Name|Message|
+|---|---|---|---|
+|19:19|![](https://avatars.slack-edge.com/2018-04-27/354445776386_e258f5ed5ba887b08668_72.jpg)|shinyu|1. はい、できれば vivliostyle-XXX 系の他プロジェクトも、そうするのがよいと思います。<br><br>2. vivliostyle.jsのpackage.jsonの “lint” および “lint-fix” スクリプトでは、.tsコードだけを対象にしてますが、今後、それ以外のコードも対象にしたいです。ほかの vivliostyle-XXX もこれを踏襲するとよいと思います。<br><br>3. vivliostyle.jsのeslintの設定はTSへの移行の前から使われていて、それをTSに移行したときに、Prettierの設定を優先して、コード修正の手間が少ないように直しました。 `@typescript-eslint/recommended` や `prettier/recommended`  を使って、もっとシンプルな設定にするとよさそうですね。|
+|19:19|![](https://avatars.slack-edge.com/2019-08-21/732685848020_f3f20736795184660348_72.png)|Kiara Translation|🇬🇧: 1. Yes, if possible, I think it is better to do other projects in vivliostyle-XXX series.<br><br>2. The “lint” and “lint-fix” scripts in package.json of vivliostyle.js target only the .ts code, but in the future I would like to include other codes as well. I think other vivliostyle-XXX should follow this.<br><br>3. The setting of eslint in vivliostyle.js has been used before migration to TS, and when it was migrated to TS, the setting of Prettier was prioritized and the effort to fix the code was reduced. . It seems better to use `@ typescript-eslint / recommended` or` prettier / recommended` to make it simpler.|
