@@ -1,0 +1,9 @@
+# 2018-08-24
+
+|Time|Icon|Name|Message|
+|---|---|---|---|
+|07:00|![](https://secure.gravatar.com/avatar/4bfb46cf7e0d60e07f9d685589e68267.jpg?s=72&d=https%3A%2F%2Fa.slack-edge.com%2Fdf10d%2Fimg%2Favatars%2Fava_0021-72.png)|Johannes Wilm|for example, this works<br><br><pre>/**<br> * Interface used for parameters passed to distributeAutoMarginBoxSizes method.<br> */<br>interface PageRuleMasterInstanceMarginBoxSizingParam {<br>  hasAutoSize(): boolean;<br><br>  getOuterMaxContentSize(): number;<br><br>  getOuterMinContentSize(): number;<br><br>  getOuterSize(): number;<br>};<br><br>/**<br> * MarginBoxSizingParam for a single page-margin box.<br> * @param container A container corresponding to the target margin box.<br> * @param style Styles specified to the target margin box.<br> */<br>class PageRuleMasterInstanceSingleBoxMarginBoxSizingParam implements PageRuleMasterInstanceMarginBoxSizingParam {<br>  private hasAutoSize_: boolean;<br>...</pre>|
+|07:02|![](https://secure.gravatar.com/avatar/4bfb46cf7e0d60e07f9d685589e68267.jpg?s=72&d=https%3A%2F%2Fa.slack-edge.com%2Fdf10d%2Fimg%2Favatars%2Fava_0021-72.png)|Johannes Wilm|so I would just recommend moving it out of that namespace or whatever  it is trying to achieve with the dot-annotation. It's not just the interface and that class. There are more things added there.|
+|07:03|![](https://secure.gravatar.com/avatar/4bfb46cf7e0d60e07f9d685589e68267.jpg?s=72&d=https%3A%2F%2Fa.slack-edge.com%2Fdf10d%2Fimg%2Favatars%2Fava_0021-72.png)|Johannes Wilm|the classname in my example may be a bit too long though. maybe you have a better idea|
+|09:52|![](https://avatars.slack-edge.com/2018-04-27/354445776386_e258f5ed5ba887b08668_72.jpg)|shinyu|Thanks! I removed the dot-annotation and put simply `interface MarginBoxSizingParam` etc. without prefix.|
+|10:35|![](https://avatars.slack-edge.com/2018-04-27/354445776386_e258f5ed5ba887b08668_72.jpg)|shinyu|TypeScript compiler errors|
