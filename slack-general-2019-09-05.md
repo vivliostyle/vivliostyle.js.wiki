@@ -1,6 +1,0 @@
-# 2019-09-05
-
-|Time|Icon|Name|Message|
-|---|---|---|---|
-|19:18|![](https://avatars.slack-edge.com/2018-04-27/354445776386_e258f5ed5ba887b08668_72.jpg)|shinyu|Open Publishing Awards—Celebration Open in Publishing<br><https://openpublishingawards.org/><br>I self-nominated Vivliostyle for the awards, that are organized by Coko Foundation (founder: Adam Hyde).<br>I mentioned Paged.js that is a Coko’s project and therefore not eligible for the awards:<br><blockquote>I know Vivliostyle is not the only project in this category implementing CSS paged media now. Paged.js is also an excellent project. I think it’s good that both exist in the world since both have different characteristics and strength. I hope both will evolve while having a positive effect on each other.</blockquote>|
-|19:18|![](https://avatars.slack-edge.com/2019-08-21/732685848020_f3f20736795184660348_72.png)|Kiara Translation|🇯🇵: オープンパブリッシングアワード—パブリッシングでのお祝い<br><https://openpublishingawards.org/><br>Coko Foundation（創設者：Adam Hyde）が主催する賞のVivliostyleを自己推薦しました。<br>Cokoのプロジェクトであるため、賞の対象ではないPaged.jsについて言及しました。<br>＆gt;現在、CSSページメディアを実装しているこのカテゴリのプロジェクトはVivliostyleだけではないことを知っています。 Paged.jsも優れたプロジェクトです。両方が異なる特性と強さを持っているので、両方が世界に存在するのは良いと思います。お互いにプラスの効果を持ちながら、両方が進化することを願っています。|
