@@ -1,0 +1,22 @@
+# 2018-09-04
+
+|Time|Icon|Name|Message|
+|---|---|---|---|
+|07:10||Github [@frivoal:matrix.org]|[vivliostyle/vivliostyle.js] spring-raining pushed to spring-raining/TS-fix: Fix 'else{if}' statements to 'else if{}'  - <https://github.com/vivliostyle/vivliostyle.js/commit/a1e6c65968ce7dd917c09a23d470cdb2349197ae>|
+|07:14||Github [@frivoal:matrix.org]|[vivliostyle/vivliostyle.js] spring-raining review_requested pull request #448: Add build environment for TypeScript source [open] - <https://github.com/vivliostyle/vivliostyle.js/pull/448>|
+|07:14||Github [@frivoal:matrix.org]|[vivliostyle/vivliostyle.js] spring-raining review_request_removed pull request #448: Add build environment for TypeScript source [open] - <https://github.com/vivliostyle/vivliostyle.js/pull/448>|
+|07:20||Github [@frivoal:matrix.org]|[vivliostyle/vivliostyle.js] spring-raining opened pull request #450: Fix `else { if {} }` statements to `else if {}` [open] - <https://github.com/vivliostyle/vivliostyle.js/pull/450>|
+|07:20||Github [@frivoal:matrix.org]|[vivliostyle/vivliostyle.js] spring-raining review_requested pull request #450: Fix `else { if {} }` statements to `else if {}` [open] - <https://github.com/vivliostyle/vivliostyle.js/pull/450>|
+|07:33||Github [@frivoal:matrix.org]|[vivliostyle/vivliostyle.js] web-flow pushed 2 commits to TS: <https://github.com/vivliostyle/vivliostyle.js/commit/0ff72882a1000a8a5263a70944c41cbf6830fbffspring-raining>: Fix 'else{if}' statements to 'else if{}'MurakamiShinyu: Merge pull request #450 from vivliostyle/spring-raining/TS-fix<br><br>Fix `else { if {} }` statements to `else if {}`|
+|07:33||Github [@frivoal:matrix.org]|[vivliostyle/vivliostyle.js] MurakamiShinyu closed pull request #450: Fix `else { if {} }` statements to `else if {}` [closed] to MurakamiShinyu - <https://github.com/vivliostyle/vivliostyle.js/pull/450>|
+|07:58||Github [@frivoal:matrix.org]|[vivliostyle/vivliostyle.js] MurakamiShinyu pushed to TS: Fix TS "An index signature parameter type cannot be..." errors  - <https://github.com/vivliostyle/vivliostyle.js/commit/066e57c186d3d55d910f11bea8c116d5ddec726c>|
+|08:35||Github [@frivoal:matrix.org]|[vivliostyle/vivliostyle.js] MurakamiShinyu pushed to TS: Fix TS "Duplicate identifier" errors  - <https://github.com/vivliostyle/vivliostyle.js/commit/3991200eb454cd338c84a5f2e6f5e2defb26edfd>|
+|09:21||Github [@frivoal:matrix.org]|[vivliostyle/vivliostyle.js] spring-raining deleted spring-raining/TS-fix|
+|10:39||Github [@frivoal:matrix.org]|[vivliostyle/vivliostyle.js] MurakamiShinyu pushed to TS: Fix again TS "An index signature parameter type cannot be..." errors  - <https://github.com/vivliostyle/vivliostyle.js/commit/1f21f398a369e4ca1eb8e2f220087a6638002442>|
+|10:44||Github [@frivoal:matrix.org]|[vivliostyle/vivliostyle.js] MurakamiShinyu pushed to TS: Fix TS "Cannot find name" errors except generics related  - <https://github.com/vivliostyle/vivliostyle.js/commit/a4621f89d79df32710730a88029acec1ddbed174>|
+|13:18||Github [@frivoal:matrix.org]|[vivliostyle/vivliostyle.js] MurakamiShinyu pushed to TS: Fix TS "Module '...' has no exported member ..." errors  - <https://github.com/vivliostyle/vivliostyle.js/commit/a8693e2045b479685c02654c78019d2abc01a74d>|
+|13:33||Github [@frivoal:matrix.org]|[vivliostyle/vivliostyle.js] MurakamiShinyu pushed to TS: Fix TS "Module '...' has no exported member ..." errors  - <https://github.com/vivliostyle/vivliostyle.js/commit/9888cb925e8981945aad77a06cca83251aabe8d1>|
+|15:36||Github [@frivoal:matrix.org]|[vivliostyle/vivliostyle.js] web-flow pushed 3 commits to TS: <https://github.com/vivliostyle/vivliostyle.js/commit/ff75dbc14b36eeb95582c51340b86e357ccd4fa1spring-raining>: Add webpack bundlerspring-raining: Update webpack configMurakamiShinyu: Merge pull request #448 from vivliostyle/TS-build<br><br>Add build environment for TypeScript source|
+|15:36||Github [@frivoal:matrix.org]|[vivliostyle/vivliostyle.js] MurakamiShinyu closed pull request #448: Add build environment for TypeScript source [closed] to MurakamiShinyu - <https://github.com/vivliostyle/vivliostyle.js/pull/448>|
+|15:39||Github [@frivoal:matrix.org]|[vivliostyle/vivliostyle.js] MurakamiShinyu deleted TS-namespace|
+|05:45||Github [@frivoal:matrix.org]|[vivliostyle/vivliostyle.js] MurakamiShinyu pushed to TS: Fix TS "Type 'Node' is not assignable to type 'Element'" error etc.  - <https://github.com/vivliostyle/vivliostyle.js/commit/2ae7fdcebbbea010c8649fa614df512134047b3b>|
