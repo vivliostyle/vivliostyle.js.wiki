@@ -1,8 +1,0 @@
-# 2019-10-25
-
-|Time|Icon|Name|Message|
-|---|---|---|---|
-|08:19|![](https://avatars.slack-edge.com/2018-04-27/354445776386_e258f5ed5ba887b08668_72.jpg)|shinyu|「Vivliostyleの今後の指針について」議論されています。意見ください。👉 `#qa-team` チャンネル|
-|08:19|![](https://avatars.slack-edge.com/2019-08-21/732685848020_f3f20736795184660348_72.png)|Kiara Translation|🇬🇧: “Vivliostyle's future guidelines” are being discussed. Please give us an opinion. : point_right: &lt;# CNR65K6KE | qa-team&gt; channel|
-|10:29|![](https://avatars.slack-edge.com/2018-04-27/354445776386_e258f5ed5ba887b08668_72.jpg)|shinyu|<!here> SlackのログをGitHub Wikiに保存することを検討しています。そうすると、だれでも見られるように公開されることになります。<br>公開にあたり、Slack に限定されることを想定したメッセージなどがあれば、ご指摘に応じて事前に削除または修正します。<br>また今後、定期的に GitHub Wiki へ公開する予定があります。その際にも同様の対応を実施する予定です。こちらについては公開時期を事前予告して、それまでに指摘があれば対応することを検討しています。|
-|10:29|![](https://avatars.slack-edge.com/2019-08-21/732685848020_f3f20736795184660348_72.png)|Kiara Translation|🇬🇧: &lt;! here&gt; We are considering saving Slack logs to GitHub Wiki. Then, it will be made public so anyone can see it.<br>When releasing a message that is supposed to be limited to Slack, we will delete or modify it in advance according to your comments.<br>In the future, there will be regular releases to the GitHub Wiki. In that case, we plan to take similar measures. For this, we are giving advance notice of the release date, and we are considering responding if there is any indication until then.|
