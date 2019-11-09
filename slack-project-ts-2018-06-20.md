@@ -1,0 +1,12 @@
+# 2018-06-20
+
+|Time|Icon|Name|Message|
+|---|---|---|---|
+|08:45|![](https://avatars.slack-edge.com/2018-04-27/354445776386_e258f5ed5ba887b08668_72.jpg)|shinyu|Closure Compiler typecheck warnings are resolved except: <br>* `WARNING - actual parameter 1 of $jscomp.makeIterator does not match formal parameter` on “for-of” transforms e.g. `for (const v of arr)`. 26 warnings<br>* `WARNING - actual parameter 1 of $jscomp.arrayFromIterable does not match formal parameter` on “arg-spread” transforms e.g. `group.match.push(...this.match);`. 4 warnings|
+|08:48|![](https://avatars.slack-edge.com/2018-04-27/354445776386_e258f5ed5ba887b08668_72.jpg)|shinyu|Updating the closure-compiler may resolve these. See:<br><https://github.com/google/closure-compiler/issues/2539>|
+|08:48|![](https://avatars.slack-edge.com/2018-04-27/354445776386_e258f5ed5ba887b08668_72.jpg)|shinyu|<https://github.com/google/closure-compiler/issues/1230>|
+|04:32|![](https://avatars.slack-edge.com/2018-04-27/354445776386_e258f5ed5ba887b08668_72.jpg)|shinyu|I tested the latest closure-compiler but the problem was not solved and more warnings occurred (many ” Property foo never defined on bar” warnings).|
+|04:34|![](https://avatars.slack-edge.com/2018-04-27/354445776386_e258f5ed5ba887b08668_72.jpg)|shinyu|I gave up updating closure-compiler and decided to ignore the warnings for now.|
+|04:35|![](https://avatars.slack-edge.com/2018-04-27/354445776386_e258f5ed5ba887b08668_72.jpg)|shinyu|and merged to the master branch.|
+|04:37|![](https://avatars.slack-edge.com/2018-04-27/354445776386_e258f5ed5ba887b08668_72.jpg)|shinyu|<https://travis-ci.org/vivliostyle/vivliostyle.js/builds/394845332>|
+|04:39|![](https://avatars.slack-edge.com/2018-04-27/354445776386_e258f5ed5ba887b08668_72.jpg)|shinyu|I have to fix this error:<br><pre>21 06 2018 03:41:52.595:ERROR [Chrome 67.0.3396 (Windows 10.0.0) | page, resolvePageSizeAndBleed | has the width and height of the paper size specified in size property]: TypeError: adapt.css.getName is not a constructor<br>    at UserContext.&lt;anonymous&gt; (<http://localhost:9876/base/test/spec/vivliostyle/page-spec.js?b378f99f6615794e5d0294eefe6915a960815a3a:76:54>)<br>Chrome 67.0.3396 (Windows 10.0.0) page resolvePageSizeAndBleed has the width and height of the paper size specified in size property FAILED<br>	TypeError: adapt.css.getName is not a constructor<br>	    at UserContext.&lt;anonymous&gt; (/home/travis/build/vivliostyle/vivliostyle.js/test/spec/vivliostyle/page-spec.js:76:54)</pre>|
