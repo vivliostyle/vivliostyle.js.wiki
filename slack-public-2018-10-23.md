@@ -1,0 +1,14 @@
+# 2018-10-23
+
+|Time|Icon|Name|Message|
+|---|---|---|---|
+|20:16||Github [@frivoal:matrix.org]|[vivliostyle/vivliostyle.js] MurakamiShinyu pushed to navigate-to-nth-page: Add navigateToNthPage function  - <https://github.com/vivliostyle/vivliostyle.js/commit/b74c3fee67c939c0b0182aa4330ecedfd7cc9eb4>|
+|20:28||Github [@frivoal:matrix.org]|[vivliostyle/vivliostyle-ui] MurakamiShinyu pushed to navigate-to-nth-page: Add "Go to Page" (Page number / Total pages) menu item.<br>Move Previous/Next menu items are removed  - <https://github.com/vivliostyle/vivliostyle-ui/commit/09d3b984d576b375448aa5723dda97150dc9c0ed>|
+|20:52||Github [@frivoal:matrix.org]|[vivliostyle/vivliostyle.js] MurakamiShinyu opened pull request #459: Add navigateToNthPage function [open] - <https://github.com/vivliostyle/vivliostyle.js/pull/459>|
+|20:55||Github [@frivoal:matrix.org]|[vivliostyle/vivliostyle-ui] MurakamiShinyu opened pull request #59: Add "Go to Page" (Page number / Total pages) menu item. [open] - <https://github.com/vivliostyle/vivliostyle-ui/pull/59>|
+|22:58||Github [@frivoal:matrix.org]|[vivliostyle/vivliostyle.js] MurakamiShinyu closed pull request #459: Add navigateToNthPage function [closed] - <https://github.com/vivliostyle/vivliostyle.js/pull/459>|
+|22:58||Github [@frivoal:matrix.org]|[vivliostyle/vivliostyle.js] web-flow pushed 2 commits to master: <https://github.com/vivliostyle/vivliostyle.js/commit/f590ff2ffe8027cb755ab0f4dd8431853cf322acMurakamiShinyu>: Add navigateToNthPage functionMurakamiShinyu: Merge pull request #459 from vivliostyle/navigate-to-nth-page<br><br>Add navigateToNthPage function|
+|22:58||Github [@frivoal:matrix.org]|[vivliostyle/vivliostyle-ui] MurakamiShinyu closed pull request #59: Add "Go to Page" (Page number / Total pages) menu item. [closed] - <https://github.com/vivliostyle/vivliostyle-ui/pull/59>|
+|22:58||Github [@frivoal:matrix.org]|[vivliostyle/vivliostyle-ui] web-flow pushed 2 commits to master: <https://github.com/vivliostyle/vivliostyle-ui/commit/663b40300649871b0ccfe8a7c148b11cce67ea10MurakamiShinyu>: Add "Go to Page" (Page number / Total pages) menu item.<br>Move Previous/Next menu items are removedMurakamiShinyu: Merge pull request #59 from vivliostyle/navigate-to-nth-page<br><br>Add "Go to Page" (Page number / Total pages) menu item.|
+|23:02||Github [@frivoal:matrix.org]|[vivliostyle/vivliostyle.js] MurakamiShinyu pushed to gh-pages: Update vivliostyle-ui (original commit: 663b40300649871b0ccfe8a7c148b11cce67ea10)  - <https://github.com/vivliostyle/vivliostyle.js/commit/5b626f535e956586cb32903712a57f99d5ee585e>|
+|00:05||Github [@frivoal:matrix.org]|[vivliostyle/vivliostyle.js] MurakamiShinyu pushed to gh-pages: Update vivliostyle.js (original commit: f590ff2ffe8027cb755ab0f4dd8431853cf322ac)  - <https://github.com/vivliostyle/vivliostyle.js/commit/33d07ecfa8c106e3800c75b331949e57a2f58f22>|
