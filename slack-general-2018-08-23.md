@@ -1,0 +1,14 @@
+# 2018-08-23
+
+|Time|Icon|Name|Message|
+|---|---|---|---|
+|07:26|![](https://secure.gravatar.com/avatar/4bfb46cf7e0d60e07f9d685589e68267.jpg?s=72&d=https%3A%2F%2Fa.slack-edge.com%2Fdf10d%2Fimg%2Favatars%2Fava_0021-72.png)|Johannes Wilm|`@shinyu` I didn't work last night as I noticed you had not committed anything yet. Once you do, I will start working on my end.|
+|07:58|![](https://avatars.slack-edge.com/2018-04-27/354445776386_e258f5ed5ba887b08668_72.jpg)|shinyu|`@Johannes Wilm` Sorry, I wrote yesterday “I will check namespace and goog stuff then.” but I didn’t yet, it will take time because the code is hard to me too.<br>I intended to do it after the converter errors were fixed.<br>I found a bunch of syntax errors yesterday, but I didn’t fix them.|
+|10:10|![](https://secure.gravatar.com/avatar/4bfb46cf7e0d60e07f9d685589e68267.jpg?s=72&d=https%3A%2F%2Fa.slack-edge.com%2Fdf10d%2Fimg%2Favatars%2Fava_0021-72.png)|Johannes Wilm|ah 🙂|
+|10:10|![](https://secure.gravatar.com/avatar/4bfb46cf7e0d60e07f9d685589e68267.jpg?s=72&d=https%3A%2F%2Fa.slack-edge.com%2Fdf10d%2Fimg%2Favatars%2Fava_0021-72.png)|Johannes Wilm|ok, I'll try to fix a few of the syntax errors|
+|11:38|![](https://secure.gravatar.com/avatar/4bfb46cf7e0d60e07f9d685589e68267.jpg?s=72&d=https%3A%2F%2Fa.slack-edge.com%2Fdf10d%2Fimg%2Favatars%2Fava_0021-72.png)|Johannes Wilm|`@shinyu` Ok, I linted and did some fixing of syntax errors that came out incorrectly from the converter and pushed. That's it from me for now.|
+|12:32|![](https://avatars.slack-edge.com/2018-04-27/354445776386_e258f5ed5ba887b08668_72.jpg)|shinyu|`@Johannes Wilm` Thanks! I will fix remaining problems.|
+|12:36|![](https://secure.gravatar.com/avatar/4bfb46cf7e0d60e07f9d685589e68267.jpg?s=72&d=https%3A%2F%2Fa.slack-edge.com%2Fdf10d%2Fimg%2Favatars%2Fava_0021-72.png)|Johannes Wilm|great! I jsy pushed another 5-6 line changes. nothing major, but I had overlooked this in the first round|
+|06:51|![](https://avatars.slack-edge.com/2018-04-27/354445776386_e258f5ed5ba887b08668_72.jpg)|shinyu|I fixed some remaining syntax errors, but not yet finished. I have to learn TypeScript. How to fix <https://github.com/vivliostyle/vivliostyle.js/blob/TS/src/ts/vivliostyle/page.ts#L1230-L1246> ?|
+|06:52|![](https://secure.gravatar.com/avatar/4bfb46cf7e0d60e07f9d685589e68267.jpg?s=72&d=https%3A%2F%2Fa.slack-edge.com%2Fdf10d%2Fimg%2Favatars%2Fava_0021-72.png)|Johannes Wilm|I saw your commit. I am also fairly new to TypeScript and I won't be able to solve that intuitively. But let me see...|
+|06:59|![](https://secure.gravatar.com/avatar/4bfb46cf7e0d60e07f9d685589e68267.jpg?s=72&d=https%3A%2F%2Fa.slack-edge.com%2Fdf10d%2Fimg%2Favatars%2Fava_0021-72.png)|Johannes Wilm|`@shinyu`. I think the problem is that one has created one class (PageRuleMasterInstance) and then tried to connect a bunch of other things below with the dot-annotation. I think that just confuses it.|
