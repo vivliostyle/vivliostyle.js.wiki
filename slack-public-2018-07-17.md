@@ -1,0 +1,12 @@
+# 2018-07-17
+
+|Time|Icon|Name|Message|
+|---|---|---|---|
+|07:10||Github [@frivoal:matrix.org]|[vivliostyle/vivliostyle.js] MurakamiShinyu pushed 2 commits to css-logical: <https://github.com/vivliostyle/vivliostyle.js/commit/90f799fb7c19e616bb74c7c7c4ecdb3758c05a0dMurakamiShinyu>: fix eslint errorsMurakamiShinyu: add text-align start/end values|
+|08:43||Github [@frivoal:matrix.org]|[vivliostyle/vivliostyle.js] MurakamiShinyu pushed to css-logical: support shorthand logical properties  - <https://github.com/vivliostyle/vivliostyle.js/commit/89f71f6bdfc314b0e4bb52aeb98727195db9ec08>|
+|10:10||Github [@frivoal:matrix.org]|[vivliostyle/vivliostyle.js] MurakamiShinyu pushed to css-logical: support more shorthand logical properties  - <https://github.com/vivliostyle/vivliostyle.js/commit/c4aaad5eb11cbc4f39ddc3ea44d5aa91e8db4693>|
+|10:23||Github [@frivoal:matrix.org]|[vivliostyle/vivliostyle.js] MurakamiShinyu pushed to css-logical: Update doc/supported-features.md  - <https://github.com/vivliostyle/vivliostyle.js/commit/91ccc302d93d58110f1a62289f098752c7013da2>|
+|10:30||Github [@frivoal:matrix.org]|[vivliostyle/vivliostyle.js] MurakamiShinyu opened pull request #443: Support CSS Logical Properties [open] - <https://github.com/vivliostyle/vivliostyle.js/pull/443>|
+|12:06||Github [@frivoal:matrix.org]|[vivliostyle/vivliostyle.js] web-flow pushed 9 commits to master: <https://github.com/vivliostyle/vivliostyle.js/commit/f7f4c3088e2f3525565fd9a992d8cf906dd429a0MurakamiShinyu>: support css logical property namesMurakamiShinyu: Merge commit '922e09c48db4ccfca370b88b0694fbbec6c054e1' into css-logicalMurakamiShinyu: support RTL on CSS logical propertiesMurakamiShinyu: fix eslint errorsMurakamiShinyu: add text-align start/end valuesMurakamiShinyu: support shorthand logical propertiesMurakamiShinyu: support more shorthand logical propertiesMurakamiShinyu: Update doc/supported-features.mdMurakamiShinyu: Merge pull request #443 from vivliostyle/css-logical<br><br>Support CSS Logical Properties|
+|12:06||Github [@frivoal:matrix.org]|[vivliostyle/vivliostyle.js] MurakamiShinyu closed pull request #443: Support CSS Logical Properties [closed] - <https://github.com/vivliostyle/vivliostyle.js/pull/443>|
+|12:15||Github [@frivoal:matrix.org]|[vivliostyle/vivliostyle.js] MurakamiShinyu pushed to gh-pages: Update vivliostyle.js (original commit: f7f4c3088e2f3525565fd9a992d8cf906dd429a0)  - <https://github.com/vivliostyle/vivliostyle.js/commit/6d010f91e78c9bd851161b89d8f562d3f77fe3a1>|
