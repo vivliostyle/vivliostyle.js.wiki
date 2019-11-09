@@ -1,7 +1,0 @@
-# 2019-09-24
-
-|Time|Icon|Name|Message|
-|---|---|---|---|
-|09:44|![](https://avatars.slack-edge.com/2019-05-15/624511073651_25909952cd7a069ceed2_72.png)|akabeko|`@shinyu` 弊社社員が合同誌 vol.2 を購入したいと言っているのですが、村上さんから預かっている中から一冊、頒布してよいでしょうか？<br>もしよろしければ代金を受け取り、今週木曜の XML パブリッシング準研究会で残りの本とともにお渡しします。|
-|09:45|![](https://avatars.slack-edge.com/2018-04-27/354445776386_e258f5ed5ba887b08668_72.jpg)|shinyu|はい、OKです 🙂|
-|09:45|![](https://avatars.slack-edge.com/2019-05-15/624511073651_25909952cd7a069ceed2_72.png)|akabeko|承知しました。|
