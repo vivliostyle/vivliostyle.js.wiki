@@ -1,12 +1,12 @@
 **Update**
-- 2019-10-08: [Change directory structure](https://github.com/vivliostyle/vivliostyle.js/pull/552)
-- 2019-08-05: [JS-to-TS migration](https://github.com/vivliostyle/vivliostyle.js/pull/536) - Vivliostyle.js changed its type check system from Google Closure Compiler to TypeScript.
+- 2019-10-08: [Change directory structure](https://github.com/vivliostyle/vivliostyle/pull/552)
+- 2019-08-05: [JS-to-TS migration](https://github.com/vivliostyle/vivliostyle/pull/536) - Vivliostyle.js changed its type check system from Google Closure Compiler to TypeScript.
 
 ***
 
 Vivliostyle Viewer consists of two components:
-- [vivliostyle.js](https://github.com/vivliostyle/vivliostyle.js): Core page layout engine. Written in **TypeScript** now.
-- [vivliostyle-ui](https://github.com/vivliostyle/vivliostyle-ui): Viewer UI for Vivliostyle.js. Written in JavaScript (ES6 modules).
+- [Core](https://github.com/vivliostyle/vivliostyle/tree/master/packages/core): Core page layout engine. Written in **TypeScript** now.
+- [Viewer](https://github.com/vivliostyle/vivliostyle/tree/master/packages/viewer): Viewer UI for Vivliostyle. Written in JavaScript (ES6 modules).
 
 ## Setting up development environment
 
@@ -14,19 +14,17 @@ Make sure that the following is installed:
 
 - [Node.js](https://nodejs.org)
 
-Clone [vivliostyle.js](https://github.com/vivliostyle/vivliostyle.js) and [vivliostyle-ui](https://github.com/vivliostyle/vivliostyle-ui):
+Clone [vivliostyle](https://github.com/vivliostyle/vivliostyle).
 
 ```
-git clone https://github.com/vivliostyle/vivliostyle.js.git
-git clone https://github.com/vivliostyle/vivliostyle-ui.git
+git clone https://github.com/vivliostyle/vivliostyle.git
 ```
 
-Vivliostyle.js is listed as a dependency in `package.json` of vivliostyle-ui. During development, you want to use the local copy of vivliostyle.js, rather than a package installed from npm. For this purpose, use `npm link` to make a symbolic link:
+@Vivliostyle/core is listed as a dependency for @vivliostyle/viewer in `package.json`. During development, you want to use the local copy of @vivliostyle/core, rather than a package installed from npm. For this purpose, use `lerna link` to make a symbolic link:
 
 ```
-cd vivliostyle-ui
-npm install
-npm link ../vivliostyle.js
+yarn install
+yarn bootstrap
 ```
 
 ## Build and serve
@@ -34,65 +32,55 @@ npm link ../vivliostyle.js
 Build and serve with Node.js:
 
 ```
-cd ../vivliostyle.js
-npm run build
-npm run build-dev
-cd ../vivliostyle-ui
-npm run build
-npm run build-dev
-npm run serve
+yarn build-dev
+yarn dev
 ```
 
-With `npm run serve`, a web server starts ([Browsersync](https://browsersync.io/) with live-reload enabled), and Google Chrome should automatically open. If no browser opens, open <http://localhost:3000/vivliostyle.js/test/files/>. On saving any source file, the browser automatically reloads.
+With `yarn dev`, a web server starts ([Browsersync](https://browsersync.io/) with live-reload enabled), and Google Chrome should automatically open. If no browser opens, open <http://localhost:3000/core/test/files/>. On saving any source file, the browser automatically reloads.
 
 ## Viewer and test files
 
-Viewer HTML file (in development mode) is located at `vivliostyle-ui/build/vivliostyle-viewer-dev.html`. You can open an (X)HTML file with a URL (relative to the viewer HTML file) specified to `x` hash parameter. For example, <http://localhost:3000/vivliostyle-ui/build/vivliostyle-viewer-dev.html#x=../../vivliostyle.js/test/files/print_media/index.html> opens a test file for print media located at `vivliostyle.js/test/files/print_media/index.html`. You can also open an EPUB directory (unzipped EPUB file) by `b` parameter. For example, <http://localhost:3000/vivliostyle-ui/build/vivliostyle-viewer-dev.html#b=../../vivliostyle.js/samples/niimi/> opens a sample EPUB directory located at `vivliostyle.js/samples/niimi/`. Note that you cannot omit the trailing slash.
-The `b` parameter also accepts Web publications (multi-HTML documents). See the PR: [Support Web Publications and similar multi-HTML documents with TOC navigation](https://github.com/vivliostyle/vivliostyle.js/pull/511).
+Viewer HTML file (in development mode) is located at `vivliostyle-ui/build/vivliostyle-viewer-dev.html`. You can open an (X)HTML file with a URL (relative to the viewer HTML file) specified to `x` hash parameter. For example, <http://localhost:3000/viewer/lib/vivliostyle-viewer-dev.html#x=../../core/test/files/print_media/index.html> opens a test file for print media located at `packages/core/test/files/print_media/index.html`. You can also open an EPUB directory (unzipped EPUB file) by `b` parameter. For example, <http://localhost:3000/viewer/lib/vivliostyle-viewer-dev.html#b=../../core/scripts/package-artifacts/samples/niimi/> opens a sample EPUB directory located at `packages/core/scripts/package-artifacts/samples/niimi/`. Note that you cannot omit the trailing slash.
+The `b` parameter also accepts Web publications (multi-HTML documents). See the PR: [Support Web Publications and similar multi-HTML documents with TOC navigation](https://github.com/vivliostyle/vivliostyle/pull/511).
 
-Test HTML files, intended to be used during development, are located at `vivliostyle.js/test/files/`. You are encouraged to add test files useful for implementing and verifying features.
+Test HTML files, intended to be used during development, are located at `packages/core/test/files/`. You are encouraged to add test files useful for implementing and verifying features.
 
-`vivliostyle.js/samples/` directory holds a public sample files, which are deployed to [the sample page on vivliostyle.org](https://vivliostyle.org/samples/).
+`packages/core/scripts/package-artifacts/samples/` directory holds a public sample files, which are deployed to [the sample page on vivliostyle.org](https://vivliostyle.org/samples/).
 
 ## Testing
 
 You need to run `npm install` under vivliostyle.js directory before running the followings.
 
-The TypeScript source files are compiled and minified by webpack with ts-loader. To build the minified JS file, run `npm run build` (under vivliostyle.js directory). The sources are type-checked and the minified file is generated under `lib/` directory.
+The TypeScript source files are compiled and minified by Rollup. To build the minified JS file, run `yarn build` (in the root directory). The sources are type-checked and the minified file is generated under `packages/core/lib/` and `packages/viewer/lib` directory.
 
-[Jasmine](http://jasmine.github.io/) is used for unit testing. Spec files are located under `test/spec/`. To run unit tests on a local machine, run `npm run test-local`.
+[Jasmine](http://jasmine.github.io/) is used for unit testing. Spec files are located under `packages/core/test/spec/`. To run unit tests on a local machine, run `npm run test-local`.
 
-~~[A forked version of CSSWG reftests](https://github.com/vivliostyle/csswg-test) can be run with vivliostyle.js. See files under `test/wpt/` for details.~~ (Currently not working, need fix!)
+~~[A forked version of CSSWG reftests](https://github.com/vivliostyle/csswg-test) can be run with vivliostyle. See files under `packages/core/test/wpt/` for details.~~ (Currently not working, need fix!)
 
-The unit tests ~~and reftests (listed in `test/wpt/metadata/MANIFEST.json`)~~ are automatically run on push to GitHub on [Travis CI](https://travis-ci.org/vivliostyle/vivliostyle.js). When pushed to master, after all tests pass, the code will be automatically deployed to github pages and can be accessed from [the sample page on vivliostyle.org](https://vivliostyle.org/samples/), so please be careful when pushing to master (merging PR).
+The unit tests ~~and reftests (listed in `packages/core/test/wpt/metadata/MANIFEST.json`)~~ are automatically run on push to GitHub on [Travis CI](https://travis-ci.org/vivliostyle/vivliostyle). When pushed to master, after all tests pass, the code will be automatically deployed to github pages and can be accessed from [the sample page on vivliostyle.org](https://vivliostyle.org/samples/), so please be careful when pushing to master (merging PR).
 
 ## Building production version
 
-You can build a production version of Vivliostyle.js by running `npm run build` under both vivliostyle.js and  vivliostyle-ui directories. All JS files of vivliostyle-ui and vivliostyle.js are concatenated to a single file.
+You can build a production version of Vivliostyle by running `yarn build` under both packages/core and packages/viewer directories. All JS files of packages/core and packages/viewer are concatenated to a single file.
 
 ## Development mode
 
-In development mode (`npm run build-dev`), the compiled JS file `vivliostyle.dev.js` and source map file `vivliostyle.dev.js.map` (both located under `vivliostyle.js/src`) are loaded by the browser and you can debug TypeScript  code in the browser's developer tools.
-
-## To debug vivliostyle.js with other web app
-
-When debug vivliostyle.js with a web app that uses `vivliostyle.min.js`, it will be useful if source-level debugging is possible without changing the file name `vivliostyle.min.js` to `vivliostyle.dev.js`. For this purpose use `npm run build-debug`. This build mode is almost same as `build-dev` but the output filename is same as production build, `vivliostyle.min.js`, and the source map file `vivliostyle.min.js.map` is generated.
-
+In development mode (`yarn build-dev`), the compiled JS file `vivliostyle.js` and source map file `vivliostyle.js.map` (both located under `packages/core/lib`) are loaded by the browser and you can debug TypeScript code in the browser's developer tools.
 
 ## Maintaining documents
 
 Please update following documents as developing.
 
-- [`CHANGELOG.md`](https://github.com/vivliostyle/vivliostyle.js/blob/master/CHANGELOG.md)
-- [`doc/property-doc-generated.md`](https://github.com/vivliostyle/vivliostyle.js/blob/master/doc/property-doc-generated.md)
-  - ~~This file can be generated with [`build/generate-property-doc.js`](https://github.com/vivliostyle/vivliostyle.js/blob/master/build/generate-property-doc.js) script as follows:~~ (Currently not working, need fix!)
+- [`CHANGELOG.md`](https://github.com/vivliostyle/vivliostyle/blob/master/CHANGELOG.md)
+- [`docs/property-doc-generated.md`](https://github.com/vivliostyle/vivliostyle.org/blob/master/docs/property-doc-generated.md)
+  - ~~This file can be generated with [`scripts/generate-property-doc.js`](https://github.com/vivliostyle/vivliostyle.org/blob/master/scripts/generate-property-doc.js) script as follows:~~ (Currently not working, need fix!)
     ```sh
-    cd doc
+    cd scripts
     curl -o anchors.json -H "Accept: application/json" 'https://test.csswg.org/shepherd/api/spec/?anchors&draft'  # Download spec data
-    node ../build/generate-property-doc
+    node ./generate-property-doc
     ```
-- [`doc/supported-features.md`](https://github.com/vivliostyle/vivliostyle.js/blob/master/doc/supported-features.md)
-  - Document about features (values, selectors, at-rules, media queries and properties) supported by Vivliostyle. Automatically deployed to https://vivliostyle.github.io/vivliostyle.js/docs/supported-features.html. ~~Update this file using information in `property-doc-generated.md`.~~
+- [`docs/supported-features.md`](https://github.com/vivliostyle/vivliostyle.org/blob/master/docs/supported-features.md)
+  - Document about features (values, selectors, at-rules, media queries and properties) supported by Vivliostyle. Automatically deployed to https://vivliostyle.org/docs/supported-features. ~~Update this file using information in `property-doc-generated.md`.~~
 
 ## Code
 
@@ -106,11 +94,11 @@ We use the [default options of Prettier](https://prettier.io/docs/en/options.htm
 
 ### Source files
 
-Source files under `src/ts/vivliostyle` are briefly described below.
+Source files under `src/vivliostyle` are briefly described below.
 
 <dl>
-<dt>vivliostyle/viewer.ts</dt>
-<dd>Exposed interface of vivliostyle.js. To use vivliostyle.js, instantiate vivliostyle.viewer.Viewer, set options, register event listeners by addListener method, and call loadDocument or loadPublication method.</dd>
+<dt>vivliostyle/core-viewer.ts</dt>
+<dd>Exposed interface of vivliostyle-core. To use vivliostyle-core, instantiate Vivliostyle.CoreViewer, set options, register event listeners by addListener method, and call loadDocument or loadPublication method.</dd>
 <dt>vivliostyle/constants.ts</dt>
 <dd>Defines constants used throughout the library.</dd>
 <dt>vivliostyle/task.ts</dt>
@@ -119,19 +107,19 @@ Source files under `src/ts/vivliostyle` are briefly described below.
 <dd>Definitions for <a href="http://web.archive.org/web/20190506055550im_/http://www.idpf.org/epub/pgt/#s2"><em>expressions</em> of Adaptive Layout</a>.</dd>
 <dt>vivliostyle/css.ts</dt>
 <dd>Definitions for various CSS values.</dd>
-<dt>vivliostyle/cssparse.ts</dt>
+<dt>vivliostyle/css-parser.ts</dt>
 <dd>CSS parser.</dd>
-<dt>vivliostyle/csscasc.ts</dt>
+<dt>vivliostyle/css-cascade.ts</dt>
 <dd>Classes for selector matching and cascading calculation.</dd>
 <dt>vivliostyle/vtree.ts</dt>
 <dd>View tree data structures.</dd>
-<dt>vivliostyle/cssstyler.ts</dt>
+<dt>vivliostyle/css-styler.ts</dt>
 <dd>Apply CSS cascade to a document incrementally.</dd>
 <dt>vivliostyle/font.ts</dt>
 <dd>Web font handling.</dd>
-<dt>vivliostyle/pm.ts</dt>
+<dt>vivliostyle/page-masters.ts</dt>
 <dd>Classes for <a href="http://web.archive.org/web/20190506055550im_/http://www.idpf.org/epub/pgt/#s3.4">page masters of Adaptive Layout</a>.</dd>
-<dt>vivliostyle/pagefloats.ts</dt>
+<dt>vivliostyle/page-floats.ts</dt>
 <dd>Page floats.</dd>
 <dt>vivliostyle/vgen.ts</dt>
 <dd>Generation of view tree.</dd>
@@ -148,5 +136,5 @@ Source files under `src/ts/vivliostyle` are briefly described below.
 
 ## Other dev documents
 
-- [Vivliostyle.js API Reference](https://github.com/vivliostyle/vivliostyle.js/blob/master/doc/api.md)
-- [src/ts/README: Migration to TypeScript finished](https://github.com/vivliostyle/vivliostyle.js/blob/master/src/ts/README.md)
+- [Vivliostyle API Reference](https://vivliostyle.org/docs/api)
+- [Migration to TypeScript finished](https://vivliostyle.org/docs/typescript-migration)
