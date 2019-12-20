@@ -127,7 +127,7 @@ Source files under `src/vivliostyle` are briefly described below.
 <dd>Generation of view tree.</dd>
 <dt>vivliostyle/layout.ts</dt>
 <dd>Content layout inside regions, including column breaking etc.</dd>
-<dt>vivliostyle/pages.ts</dt>
+<dt>vivliostyle/css-page.ts</dt>
 <dd>Support for <a href="https://drafts.csswg.org/css-page/">CSS Paged Media</a>.</dd>
 <dt>vivliostyle/ops.ts</dt>
 <dd>Select page master, layout regions (columns) one by one etc.</dd>
