@@ -125,79 +125,77 @@ Please update the following documents as developing.
 - [Supported CSS Features](./supported-css-features.md)
   - Document about CSS features (values, selectors, at-rules, media queries and properties) supported by Vivliostyle.
 
-## Code
-
-### Source files
+## Source files
 
 Source files under `packages/core/src/` are briefly described below.
 
-#### `vivliostyle/core-viewer.ts`
+### `vivliostyle/core-viewer.ts`
 
 - Exposed interface of vivliostyle-core. To use vivliostyle-core, instantiate
   Vivliostyle.CoreViewer, set options, register event listeners by addListener
   method, and call loadDocument or loadPublication method.
 
-#### `vivliostyle/constants.ts`
+### `vivliostyle/constants.ts`
 
 - Defines constants used throughout the library.
 
-#### `vivliostyle/task.ts`
+### `vivliostyle/task.ts`
 
 - Task scheduling.
 
-#### `vivliostyle/exprs.ts`
+### `vivliostyle/exprs.ts`
 
 - Definitions for [expressions](http://www.idpf.org/epub/pgt/#s2) of Adaptive Layout.
 
-#### `vivliostyle/css.ts`
+### `vivliostyle/css.ts`
 
 - Definitions for various CSS values.
 
-#### `vivliostyle/css-parser.ts`
+### `vivliostyle/css-parser.ts`
 
 - CSS parser.
 
-#### `vivliostyle/css-cascade.ts`
+### `vivliostyle/css-cascade.ts`
 
 - Classes for selector matching and cascading calculation.
 
-#### `vivliostyle/vtree.ts`
+### `vivliostyle/vtree.ts`
 
 - View tree data structures.
 
-#### `vivliostyle/css-styler.ts`
+### `vivliostyle/css-styler.ts`
 
 - Apply CSS cascade to a document incrementally.
 
-#### `vivliostyle/font.ts`
+### `vivliostyle/font.ts`
 
 - Web font handling.
 
-#### `vivliostyle/page-masters.ts`
+### `vivliostyle/page-masters.ts`
 
 - Classes for [page masters of Adaptive Layout](http://www.idpf.org/epub/pgt/#s3.4).
 
-#### `vivliostyle/page-floats.ts`
+### `vivliostyle/page-floats.ts`
 
 - Page floats.
 
-#### `vivliostyle/vgen.ts`
+### `vivliostyle/vgen.ts`
 
 - Generation of view tree.
 
-#### `vivliostyle/layout.ts`
+### `vivliostyle/layout.ts`
 
 - Content layout inside regions, including column breaking etc.
 
-#### `vivliostyle/css-page.ts`
+### `vivliostyle/css-page.ts`
 
 - Support for [CSS Paged Media](https://drafts.csswg.org/css-page/).
 
-#### `vivliostyle/ops.ts`
+### `vivliostyle/ops.ts`
 
 - Select page master, layout regions (columns) one by one etc.
 
-#### `vivliostyle/epub.ts`
+### `vivliostyle/epub.ts`
 
 - Handling EPUB metadata, rendering pages etc.
 
