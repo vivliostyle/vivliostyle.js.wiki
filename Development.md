@@ -1,5 +1,5 @@
 **Update**
-- 2020-03-31: update for Vivliostyle.js v2.0.0
+- 2020-04-01: update for Vivliostyle.js v2.0.0
 - 2019-12-17: [Vivliostyle 2020 Project](https://github.com/vivliostyle/vivliostyle.js/issues/620)
 - 2019-10-08: [Change directory structure](https://github.com/vivliostyle/vivliostyle.js/pull/552)
 - 2019-08-05: [JS-to-TS migration](https://github.com/vivliostyle/vivliostyle.js/pull/536) - Vivliostyle.js changed its type check system from Google Closure Compiler to TypeScript.
@@ -42,7 +42,7 @@ yarn dev        # start watching source files and open browser.
 
 With `yarn dev`, a web server starts ([Browsersync](https://browsersync.io/) with live-reload enabled), and Google Chrome should automatically open. If no browser opens, open <http://localhost:3000/core/test/files/>. On saving any source file, the browser automatically reloads.
 
-## Viewer and test files
+### Viewer and test files
 
 Viewer HTML file (in development mode) is located at `packages/viewer/lib/vivliostyle-viewer-dev.html`. You can open an (X)HTML file with a URL (relative to the viewer HTML file) specified to `#src=` hash parameter. For example, <http://localhost:3000/viewer/lib/vivliostyle-viewer-dev.html#src=../../core/test/files/print_media/index.html> opens a test file for print media located at `packages/core/test/files/print_media/index.html`.
 
@@ -50,7 +50,7 @@ Test HTML files, intended to be used during development, are located at `package
 
 The `packages/core/scripts/package-artifacts/samples/` directory holds sample files for testing. See [Vivliostyle Samples](https://vivliostyle.org/samples/) for more samples.
 
-## Testing
+### Testing
 
 The TypeScript source files are compiled and minified by Rollup. To build the minified version of JavaScript files, run `yarn build` (in the repository root directory). The sources are type-checked and the minified file will be generated under `packages/core/lib/` and `packages/viewer/lib` directories.
 
@@ -58,11 +58,7 @@ The TypeScript source files are compiled and minified by Rollup. To build the mi
 
 The unit tests is automatically invoked in [Travis CI](https://travis-ci.org/vivliostyle/vivliostyle.js) when pushing to GitHub. When pushed to master, after all tests pass, the code will be automatically deployed as the [Canary release](https://vivliostyle.github.io/#canary-release-equivalent-to-master) so please be careful when pushing to master (merging PR).
 
-## Building production version
-
-You can build a production version of Vivliostyle by running `yarn build` under both packages/core and packages/viewer directories. All JS files of packages/core and packages/viewer are concatenated to a single file.
-
-## Development mode
+### Development mode
 
 In development mode (`yarn dev`), you can debug Vivliostyle.js with TypeScript source code in your browser's DevTools.
 
