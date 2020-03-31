@@ -5,11 +5,21 @@
 - 2019-08-05: [JS-to-TS migration](https://github.com/vivliostyle/vivliostyle.js/pull/536) - Vivliostyle.js changed its type check system from Google Closure Compiler to TypeScript.
 
 ***
+Similar documents:
+- [Contribution Guide](https://docs.vivliostyle.org/#/contribution-guide) in <https://docs.vivliostyle.org>
+  - Almost same as this document, but [Japanese version](https://docs.vivliostyle.org/#/ja/contribution-guide) exists.
+- [CONTRIBUTING.md](https://github.com/vivliostyle/vivliostyle.js/blob/master/CONTRIBUTING.md) in this repository
+  - Subset version of [Contribution Guide](https://docs.vivliostyle.org/#/contribution-guide).
+
+***
+
+## Module structure
 
 Vivliostyle.js consists of two components:
 
-- [Core](https://github.com/vivliostyle/vivliostyle.js/tree/master/packages/core): Vivliostyle.js Core layout engine.
-- [Viewer](https://github.com/vivliostyle/vivliostyle.js/tree/master/packages/viewer): Vivliostyle.js Viewer UI.
+| [Core](https://github.com/vivliostyle/vivliostyle.js/tree/master/packages/core) | [Viewer](https://github.com/vivliostyle/vivliostyle.js/tree/master/packages/viewer) |
+| --------------------------------- | --------------------------------- |
+| Vivliostyle.js Core layout engine | Vivliostyle.js Viewer UI          |
 
 ## Setup a development environment
 
